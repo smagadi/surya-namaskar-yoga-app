@@ -1,0 +1,196 @@
+{
+  "surya_namaskar_poses": [
+    {
+      "id": 1,
+      "name": "Pranamasana",
+      "english_name": "Prayer Pose",
+      "instruction": "Stand straight with feet together. Join your palms in prayer position at your chest center.",
+      "corrections": {
+        "hands_not_centered": "Bring your palms to the center of your chest",
+        "feet_not_together": "Keep your feet together",
+        "posture_not_straight": "Stand tall with your spine straight"
+      },
+      "rules": {
+        "wrist_distance": {"max": 0.05, "description": "Wrists should be close together"},
+        "shoulder_alignment": {"tolerance": 0.1, "description": "Shoulders should be level"},
+        "ankle_distance": {"max": 0.1, "description": "Feet should be close together"}
+      }
+    },
+    {
+      "id": 2,
+      "name": "Hasta Uttanasana",
+      "english_name": "Upward Salute",
+      "instruction": "Inhale and raise your arms overhead. Arch your back slightly and look up.",
+      "corrections": {
+        "arms_not_straight": "Straighten your arms completely",
+        "back_not_arched": "Gently arch your back and look up",
+        "arms_not_overhead": "Raise your arms fully overhead"
+      },
+      "rules": {
+        "wrist_height": {"min_ratio": 0.95, "description": "Arms should be raised high"},
+        "elbow_angle": {"min": 160, "description": "Arms should be straight"},
+        "spine_curve": {"min_arch": 0.1, "description": "Slight backward arch"}
+      }
+    },
+    {
+      "id": 3,
+      "name": "Padahastasana",
+      "english_name": "Standing Forward Fold",
+      "instruction": "Exhale and bend forward from your hips. Try to touch your toes or place palms on the ground.",
+      "corrections": {
+        "knees_bent": "Keep your legs straight",
+        "hands_not_down": "Bring your hands closer to your feet",
+        "hips_not_hinged": "Bend forward from your hips, not your waist"
+      },
+      "rules": {
+        "knee_angle": {"min": 160, "description": "Legs should be straight"},
+        "hip_angle": {"max": 90, "description": "Forward fold from hips"},
+        "hand_foot_distance": {"max": 0.3, "description": "Hands should be near feet"}
+      }
+    },
+    {
+      "id": 4,
+      "name": "Ashwa Sanchalanasana",
+      "english_name": "Low Lunge",
+      "instruction": "Step your right leg back into a lunge. Keep your left knee over your ankle.",
+      "corrections": {
+        "front_knee_forward": "Keep your front knee over your ankle",
+        "back_leg_not_straight": "Straighten your back leg",
+        "torso_not_upright": "Keep your torso upright"
+      },
+      "rules": {
+        "front_knee_angle": {"range": [80, 100], "description": "Front knee at 90 degrees"},
+        "back_leg_angle": {"min": 160, "description": "Back leg should be straight"},
+        "torso_angle": {"range": [80, 100], "description": "Torso upright"}
+      }
+    },
+    {
+      "id": 5,
+      "name": "Dandasana",
+      "english_name": "Plank Pose",
+      "instruction": "Step back into plank position. Keep your body in a straight line from head to heels.",
+      "corrections": {
+        "hips_too_high": "Lower your hips to align with your body",
+        "hips_too_low": "Engage your core and lift your hips",
+        "arms_not_straight": "Keep your arms straight and strong"
+      },
+      "rules": {
+        "body_alignment": {"max_deviation": 0.1, "description": "Body should be straight"},
+        "arm_angle": {"min": 160, "description": "Arms should be straight"},
+        "core_engagement": {"min_stability": 0.8, "description": "Core should be engaged"}
+      }
+    },
+    {
+      "id": 6,
+      "name": "Ashtanga Namaskara",
+      "english_name": "Eight-Limbed Pose",
+      "instruction": "Lower your knees, chest, and chin to the ground. Keep your hips up.",
+      "corrections": {
+        "hips_too_low": "Keep your hips elevated",
+        "chest_not_down": "Lower your chest to the ground",
+        "elbows_out": "Keep your elbows close to your body"
+      },
+      "rules": {
+        "hip_height": {"min_ratio": 0.6, "description": "Hips should be elevated"},
+        "chest_ground": {"max_distance": 0.1, "description": "Chest should be low"},
+        "elbow_body": {"max_distance": 0.2, "description": "Elbows close to body"}
+      }
+    },
+    {
+      "id": 7,
+      "name": "Bhujangasana",
+      "english_name": "Cobra Pose",
+      "instruction": "Slide forward and lift your chest. Keep your pelvis on the ground and arms supporting.",
+      "corrections": {
+        "pelvis_lifted": "Keep your pelvis grounded",
+        "shoulders_hunched": "Roll your shoulders back and down",
+        "chest_not_open": "Open your chest and lift your heart"
+      },
+      "rules": {
+        "pelvis_ground": {"max_height": 0.05, "description": "Pelvis should touch ground"},
+        "chest_lift": {"min_ratio": 0.3, "description": "Chest should be lifted"},
+        "shoulder_position": {"min_retraction": 0.2, "description": "Shoulders back"}
+      }
+    },
+    {
+      "id": 8,
+      "name": "Adho Mukha Svanasana",
+      "english_name": "Downward-Facing Dog",
+      "instruction": "Lift your hips up and back. Create an inverted V shape with your body.",
+      "corrections": {
+        "hips_not_high": "Lift your hips higher",
+        "heels_not_down": "Try to lower your heels toward the ground",
+        "arms_bent": "Straighten your arms and engage your shoulders"
+      },
+      "rules": {
+        "hip_height": {"min_ratio": 0.8, "description": "Hips should be high"},
+        "arm_angle": {"min": 160, "description": "Arms should be straight"},
+        "v_shape": {"angle_range": [60, 90], "description": "Body should form V shape"}
+      }
+    },
+    {
+      "id": 9,
+      "name": "Ashwa Sanchalanasana",
+      "english_name": "Low Lunge (Left)",
+      "instruction": "Step your left foot forward. Keep your right leg back and straight.",
+      "corrections": {
+        "front_knee_forward": "Keep your front knee over your ankle",
+        "back_leg_not_straight": "Straighten your back leg",
+        "torso_not_upright": "Keep your torso upright"
+      },
+      "rules": {
+        "front_knee_angle": {"range": [80, 100], "description": "Front knee at 90 degrees"},
+        "back_leg_angle": {"min": 160, "description": "Back leg should be straight"},
+        "torso_angle": {"range": [80, 100], "description": "Torso upright"}
+      }
+    },
+    {
+      "id": 10,
+      "name": "Padahastasana",
+      "english_name": "Standing Forward Fold",
+      "instruction": "Bring both feet together and fold forward. Try to touch your toes.",
+      "corrections": {
+        "knees_bent": "Keep your legs straight",
+        "hands_not_down": "Bring your hands closer to your feet",
+        "hips_not_hinged": "Bend forward from your hips, not your waist"
+      },
+      "rules": {
+        "knee_angle": {"min": 160, "description": "Legs should be straight"},
+        "hip_angle": {"max": 90, "description": "Forward fold from hips"},
+        "hand_foot_distance": {"max": 0.3, "description": "Hands should be near feet"}
+      }
+    },
+    {
+      "id": 11,
+      "name": "Hasta Uttanasana",
+      "english_name": "Upward Salute",
+      "instruction": "Inhale and rise up with arms overhead. Arch your back slightly.",
+      "corrections": {
+        "arms_not_straight": "Straighten your arms completely",
+        "back_not_arched": "Gently arch your back and look up",
+        "arms_not_overhead": "Raise your arms fully overhead"
+      },
+      "rules": {
+        "wrist_height": {"min_ratio": 0.95, "description": "Arms should be raised high"},
+        "elbow_angle": {"min": 160, "description": "Arms should be straight"},
+        "spine_curve": {"min_arch": 0.1, "description": "Slight backward arch"}
+      }
+    },
+    {
+      "id": 12,
+      "name": "Pranamasana",
+      "english_name": "Prayer Pose",
+      "instruction": "Return to prayer position. Stand straight with palms together at your chest.",
+      "corrections": {
+        "hands_not_centered": "Bring your palms to the center of your chest",
+        "feet_not_together": "Keep your feet together",
+        "posture_not_straight": "Stand tall with your spine straight"
+      },
+      "rules": {
+        "wrist_distance": {"max": 0.05, "description": "Wrists should be close together"},
+        "shoulder_alignment": {"tolerance": 0.1, "description": "Shoulders should be level"},
+        "ankle_distance": {"max": 0.1, "description": "Feet should be close together"}
+      }
+    }
+  ]
+}
